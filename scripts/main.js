@@ -7,7 +7,7 @@ var terminal = document.getElementById("terminal");
 var git = 0;
 var commands = [];
 
-const cvPath = "assets/graphic design.pdf";
+const cvPath = "assets/Prerna_Dikondwar_UIUXfinal.pdf";
 
 // Romanian language support removed — site is English-only
 
@@ -90,6 +90,9 @@ function commander(cmd) {
     case "education":
       loopLines(education, "color2 margin", 80);
       break;
+    case "skills":
+      loopLines(skills, "color2 margin", 80);
+      break;
     case "resume":
       addLine("Downloading resume...", "color2", 80);
       downloadCV();
@@ -134,7 +137,7 @@ function downloadCV() {
   setTimeout(function () {
     const link = document.createElement("a");
     link.href = cvPath;
-    link.download = "graphic design.pdf";
+    link.download = "Prerna_Dikondwar_UIUXfinal.pdf";
     link.target = "_blank";
     document.body.appendChild(link);
     link.click();

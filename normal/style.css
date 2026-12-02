@@ -389,10 +389,6 @@ p {
   transition: transform 200ms ease, border-color 200ms ease, background 200ms ease;
 }
 
-.project-card:last-child {
-  grid-column: 1 / -1;
-}
-
 .project-card:hover {
   transform: translateY(-4px);
   border-color: rgba(255, 172, 214, 0.42);
@@ -406,27 +402,54 @@ p {
 }
 
 .ambulance-art {
-  height: auto;
-  max-height: 360px;
+  height: 220px;
   display: grid;
   place-items: center;
   background: #111a2b;
 }
 
 .nextalk-art {
-  height: auto;
-  max-height: 360px;
+  height: 220px;
   display: grid;
   place-items: center;
   background: #111a2b;
 }
 
 .rural-art {
-  height: auto;
-  max-height: 360px;
+  height: 220px;
   display: grid;
   place-items: center;
   background: #111a2b;
+}
+
+.design-art,
+.brochure-art {
+  display: grid;
+  place-items: center;
+  text-align: center;
+  background:
+    linear-gradient(135deg, rgba(255, 172, 214, 0.22), transparent 55%),
+    #171527;
+}
+
+.brochure-art {
+  background:
+    linear-gradient(135deg, rgba(130, 189, 255, 0.18), transparent 55%),
+    #131b2a;
+}
+
+.design-art span,
+.brochure-art span {
+  color: var(--muted);
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+  line-height: 1.35;
+}
+
+.design-art strong,
+.brochure-art strong {
+  color: var(--pink-bright);
+  font-size: 1.8rem;
 }
 
 .case-study-image {
@@ -706,6 +729,10 @@ p {
   .project-art {
     height: 190px;
   }
+
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 600px) {
@@ -788,10 +815,6 @@ p {
   .project-grid {
     grid-template-columns: 1fr;
     gap: 17px;
-  }
-
-  .project-card:last-child {
-    grid-column: auto;
   }
 
   .project-art {
