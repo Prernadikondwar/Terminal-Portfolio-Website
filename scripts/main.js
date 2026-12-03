@@ -81,6 +81,10 @@ function commander(cmd) {
     case "projects":
       loopLines(projects, "color2 margin", 80);
       break;
+    case "demo":
+      addLine("Opening the Figma design demo...", "color2", 80);
+      newTab("assets/figma-demo.mp4");
+      break;
     case "experience":
       loopLines(experience, "color2 margin", 80);
       break;

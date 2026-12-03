@@ -14,6 +14,7 @@ var help = [
   '<span class="command">skills</span>             View my design and technical skills',
   '<span class="command">resume</span>             View my design portfolio PDF',
   '<span class="command">projects</span>           View my design projects',
+  '<span class="command">demo</span>               Watch my Figma demo',
   '<span class="command">contact</span>            View my socials',
   '<span class="command">clear</span>              Clear terminal',
   "<br>",

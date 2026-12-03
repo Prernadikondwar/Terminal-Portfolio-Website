@@ -509,6 +509,97 @@ p {
   font-style: italic;
 }
 
+.demo-section {
+  display: grid;
+  grid-template-columns: 0.72fr 1.28fr;
+  gap: 38px;
+  align-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(255, 172, 214, 0.11), transparent 18rem),
+    linear-gradient(135deg, rgba(20, 21, 33, 0.96), rgba(15, 16, 27, 0.88));
+}
+
+.demo-copy h2 {
+  margin-bottom: 20px;
+  font-size: clamp(2.2rem, 4vw, 3.4rem);
+  letter-spacing: -0.06em;
+  line-height: 1.05;
+}
+
+.demo-copy > p:not(.eyebrow) {
+  color: #c4c0cb;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.demo-link {
+  display: inline-flex;
+  margin-top: 8px;
+  color: var(--pink-bright);
+}
+
+.demo-player {
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 16px;
+  background: #090a10;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.35);
+}
+
+.demo-player-top,
+.demo-player-footer {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 0 16px;
+  color: #aaa7b3;
+  font-size: 0.68rem;
+}
+
+.demo-player-top {
+  border-bottom: 1px solid var(--line);
+}
+
+.demo-player-top i {
+  width: 7px;
+  height: 7px;
+  display: inline-block;
+  margin-right: 7px;
+  border-radius: 50%;
+  background: #ff7b99;
+  box-shadow: 8px 0 #ffc66d, 16px 0 #72d7a1;
+}
+
+.demo-player-top i + * {
+  margin-left: 16px;
+}
+
+.demo-player video {
+  width: 100%;
+  max-height: 430px;
+  display: block;
+  background: #050609;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+}
+
+.demo-player-footer {
+  min-height: 48px;
+  justify-content: flex-start;
+  border-top: 1px solid var(--line);
+}
+
+.demo-player-footer span {
+  border: 1px solid rgba(255, 172, 214, 0.18);
+  border-radius: 999px;
+  padding: 4px 8px;
+  color: #cfcbd5;
+}
+
 .skills-section {
   display: grid;
   grid-template-columns: 0.85fr 1.15fr;
@@ -721,7 +812,8 @@ p {
   .about-section,
   .skills-section,
   .experience-section,
-  .credentials-section {
+  .credentials-section,
+  .demo-section {
     grid-template-columns: 1fr;
     gap: 30px;
   }
@@ -808,7 +900,8 @@ p {
   .about-section,
   .skills-section,
   .experience-section,
-  .credentials-section {
+  .credentials-section,
+  .demo-section {
     gap: 24px;
   }
 
